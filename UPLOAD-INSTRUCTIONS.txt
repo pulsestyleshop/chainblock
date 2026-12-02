@@ -1,0 +1,9 @@
+CHAINBLOCK WEBSITE - FLAT FILE VERSION
+
+Upload ALL files in this ZIP directly to the ROOT of your GitHub repository.
+Do not create an assets folder.
+
+Files include all HTML pages, style.css, and app.js.
+The HTML pages have been updated to load style.css and app.js from the same root folder.
+
+After upload, your repository should show index.html, style.css, app.js, and the other HTML files together.
